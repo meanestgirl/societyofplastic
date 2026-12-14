@@ -1,0 +1,44 @@
+@font-face{font-family:'Permanent Marker';src:url(assets/fonts/permanent-marker-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Gloria Hallelujah';src:url(assets/fonts/gloria-hallelujah-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Special Elite';src:url(assets/fonts/special-elite-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url(assets/fonts/playfair-display-latin-900-italic.woff2) format('woff2');font-weight:900;font-style:italic;font-display:swap}
+@font-face{font-family:'Bebas Neue';src:url(assets/fonts/bebas-neue-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Pacifico';src:url(assets/fonts/pacifico-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Lobster';src:url(assets/fonts/lobster-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Dancing Script';src:url(assets/fonts/dancing-script-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Great Vibes';src:url(assets/fonts/great-vibes-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Sacramento';src:url(assets/fonts/sacramento-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Satisfy';src:url(assets/fonts/satisfy-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Parisienne';src:url(assets/fonts/parisienne-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Caveat';src:url(assets/fonts/caveat-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Indie Flower';src:url(assets/fonts/indie-flower-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Shadows Into Light';src:url(assets/fonts/shadows-into-light-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Bubblegum Sans';src:url(assets/fonts/bubblegum-sans-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Chewy';src:url(assets/fonts/chewy-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Sniglet';src:url(assets/fonts/sniglet-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Cherry Bomb One';src:url(assets/fonts/cherry-bomb-one-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Monoton';src:url(assets/fonts/monoton-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Press Start 2P';src:url(assets/fonts/press-start-2p-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+
+/* ===== The Plastics: lebih centil ===== */
+#window-content .holo-card h3,#window-content .bb-panel h4{background:none!important;text-shadow:none!important;color:var(--pink-hot)!important;padding:2px 0;font-size:1.25rem}
+#window-content .holo-card h3::before,#window-content .holo-card h3::after{content:" ♡ "}
+#window-content .bb-panel h4{text-align:center;font-size:1rem}
+html[data-theme] #window-content .plastic-card,html[data-theme="light"] #window-content .plastics-grid+.holo-card{background:linear-gradient(160deg,#fff 0%,#FFD6EC 55%,#E9D8FF 100%);border:3px solid #fff;outline:2px dashed #FF5FAE;outline-offset:3px;border-radius:24px;box-shadow:0 10px 22px rgba(230,33,127,.28)}
+html[data-theme="dark"] #window-content .plastic-card{background:linear-gradient(160deg,#4B1948,#34163B)}
+#window-content .plastics-grid{gap:20px;padding:6px}
+#window-content .plastic-card{position:relative;transition:transform .2s}
+#window-content .plastic-card:nth-child(odd){transform:rotate(-1.5deg)}
+#window-content .plastic-card:nth-child(even){transform:rotate(1.5deg)}
+#window-content .plastic-card:hover{transform:rotate(0) scale(1.03)}
+#window-content .plastic-card::before{content:"🎀";position:absolute;top:-16px;right:-6px;font-size:2rem;z-index:2}
+#window-content .plastic-photo.big{height:230px;background:#fff;padding:7px;border-radius:18px;box-shadow:0 4px 12px rgba(230,33,127,.3)}
+#window-content .plastic-photo.big img{border-radius:12px;object-fit:cover}
+#window-content .pl-tag::before,#window-content .pl-tag::after{content:" ✦ "}
+#window-content .pl-rule{background:#fff;color:#A80F58;border:2px dotted #FF8FC7;border-radius:999px;padding:6px 12px}
+#window-content .plastic-card .score-bar-track{border-radius:999px;border:2px solid #fff;box-shadow:0 0 0 1px #FF5FAE}
+#window-content .plastic-badge{font-size:.75rem;padding:4px 14px}
+/* ===== Burn Book ===== */
+.bb-txt span{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#window-content .bb-pick[data-font]{min-height:52px;font-size:1.15rem}
+#window-content .bb-pick[data-font="pixel"]{font-size:.6rem}

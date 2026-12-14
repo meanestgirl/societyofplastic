@@ -1,0 +1,16 @@
+#ix-net{background:linear-gradient(#FF79BC,#E6217F);border:3px dashed #fff;color:#fff;box-shadow:0 0 0 3px #FF79BC}
+.ix-box h3::before{content:"💋 "}.ix-box h3::after{content:" ♡"}
+.ix-blinks{display:grid;gap:5px;padding:8px}
+.ix-blinks span{padding:5px;border:3px ridge #FF8FC7;text-align:center;font:400 .62rem Arial,monospace;background:#fff;color:#E6217F;animation:ixb 1s steps(1) infinite}
+.ix-blinks span:nth-child(even){background:#E6217F;color:#fff;animation-delay:.5s}
+@keyframes ixb{50%{filter:brightness(1.12) saturate(1.4)}}
+.ix-rules{margin:0;padding:10px 12px 10px 28px}.ix-rules li{margin-bottom:4px}
+.ix-fetch{width:100%;min-height:40px;border:3px solid #fff;border-radius:999px;background:linear-gradient(#FF79BC,#E6217F);color:#fff;font:700 .85rem 'Dafo',Arial,sans-serif;box-shadow:0 3px 0 #A80F58}
+.ix-fetch+p{margin:8px 0 0;text-align:center;font-weight:700;color:#A80F58}
+.ix-typing{opacity:.95;border:1.5px dashed #E6217F}
+.ix-typing em{display:block;font-size:.6rem;color:#A80F58}
+.ix-typing span::after{content:"▌";color:#E6217F;animation:ixb2 .6s steps(1) infinite}
+@keyframes ixb2{50%{opacity:0}}
+.ix-spark{position:fixed;pointer-events:none;z-index:99999;font-size:16px;color:#FF2E9A;text-shadow:0 0 4px #fff;animation:ixs .7s ease-out forwards}
+@keyframes ixs{to{opacity:0;transform:translateY(26px) rotate(90deg) scale(.4)}}
+@media(prefers-reduced-motion:reduce){.ix-blinks span{animation:none}}

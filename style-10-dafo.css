@@ -1,0 +1,6 @@
+/* Semua judul, header jendela, label tombol utama & nama pakai Dafo (fallback Arial untuk emoji/simbol) */
+.xp-titlebar,.xp-titlebar .xp-title-text,.cdp-title,.rules-head,.rules-title,.ix-head,.ix-head b,.bb-top-cta b,
+.glossy-btn,.taskbar-pill,.cta-utama,.res-card b,.who b,.bb-intro h2,.bb-panel h4,#window-content b.name,
+.holo-card h1,.holo-card h2,.holo-card h3,.holo-card h4,#window-content legend,#window-content summary{font-family:Dafo,Arial,sans-serif!important;letter-spacing:normal}
+.xp-titlebar button,.xp-titlebar [class*=ctrl],.xp-titlebar [class*=btn]{font-family:Arial,Helvetica,sans-serif!important}
+.bb-pick,.bb-sw,.rx-b,.bb-report{font-family:Arial,Helvetica,sans-serif}

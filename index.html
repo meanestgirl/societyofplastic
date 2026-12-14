@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secrets of Burnbook — Plastics Quiz &amp; Burn Book</title>
+<meta name="description" content="Which Plastic are you? Take the quiz, find your lunch table, and stick a page in the Burn Book.">
+<meta name="theme-color" content="#E6217F">
+<meta property="og:title" content="Secrets of Burnbook — Plastics Quiz &amp; Burn Book">
+<meta property="og:description" content="Where do you sit? Take the quiz. You can’t sit with us.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%96%3C/text%3E%3C/svg%3E">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Isi dengan domainmu lalu hapus tanda komentar (gambar 1200x630) -->
+<!-- <meta property="og:url" content="https://DOMAINMU/"> -->
+<!-- <meta property="og:image" content="https://DOMAINMU/assets/og.jpg"> -->
+<script src="js/prefs.js"></script>
+
+
+
+<link rel="stylesheet" href="style-01-base.css">
+<link rel="stylesheet" href="style-02-v10.css" id="v10-css">
+</head>
+<body>
+  <noscript>
+    <style>#dialup-screen,.desktop-icons-col,#xp-taskbar,#main-window{display:none!important}</style>
+    <p class="noscript-msg"><b>Secrets of Burnbook</b> needs JavaScript. Turn it on and reload. 💅<br>Situs ini butuh JavaScript. Aktifkan lalu muat ulang.</p>
+  </noscript>
+
+  <!-- Marquee Atas -->
+  <div class="top-marquee-bar" role="marquee" aria-label="Cafeteria announcements">
+    <div class="marquee-track">💅 THE PLASTICS ★ On Wednesdays we wear pink ★ You can’t sit with us ★ That’s so fetch ★ REGINA ★ GRETCHEN ★ KAREN ★ Get in, loser, we’re going shopping ★ Is butter a carb? ★ Four for you, Glen Coco ★ The limit does not exist ★ Grool ★ Fer sher ★ Stop trying to make fetch happen ★ 💅</div>
+  </div>
+
+  <!-- Banner Mode Rabu -->
+  <div id="wednesday-banner" role="status">
+    🎀 It’s Wednesday. Wear pink or you can’t sit with us. 🎀
+  </div>
+
+  <!-- Pop-up Pengunjung ke-1.000.000 -->
+  <aside id="million-popup" aria-label="Visitor notification">
+    <div class="popup-head">
+      <span>🎉 Y2K PRIZE!</span>
+      <button type="button" class="close-x" id="close-million-btn" aria-label="Close pop-up">×</button>
+    </div>
+    <p class="popup-text">
+      “Congrats! You’re visitor #1,000,000.” That’s so fetch. 💅
+    </p>
+  </aside>
+
+  <!-- Latar Bintang & Kupu-Kupu -->
+  <div id="twinkle-layer" aria-hidden="true"></div>
+
+  <!-- Desktop Utama -->
+  <main id="desktop-wallpaper">
+    <div class="desktop-layout">
+      <!-- Ikon Program & Ikon Dekoratif -->
+      <nav class="desktop-icons-col" aria-label="Desktop icons">
+        <button type="button" class="desktop-icon" data-action="open-plastics"><div class="icon-thumb icon-emoji" aria-hidden="true">💅</div><span>The Plastics.exe</span></button>
+        <button type="button" class="desktop-icon" data-action="open-quiz1">
+          <div class="icon-thumb" id="icon-slot-quiz1"></div>
+          <span>Which Plastic.exe</span>
+        </button>
+
+        <button type="button" class="desktop-icon" data-action="open-quiz2">
+          <div class="icon-thumb" id="icon-slot-quiz2"></div>
+          <span>Queen Bee.exe</span>
+        </button>
+
+        <button type="button" class="desktop-icon" data-action="open-quiz3">
+          <div class="icon-thumb" id="icon-slot-quiz3"></div>
+          <span>Lunch Map.exe</span>
+        </button>
+
+
+        <button type="button" class="desktop-icon" data-action="open-burnbook">
+          <div class="icon-thumb" id="icon-slot-burnbook"></div>
+          <span>Burn Book.exe</span>
+        </button>
+
+        <button type="button" class="desktop-icon" data-action="open-inbox">
+          <div class="icon-thumb" id="icon-slot-inbox"></div>
+          <span>Text Inbox.exe</span>
+        </button>
+
+        <button type="button" class="desktop-icon" data-action="open-diary">
+          <div class="icon-thumb" id="icon-slot-diary"></div>
+          <span>Cady's Diary.exe</span>
+        </button>
+
+        <button type="button" class="desktop-icon" data-action="open-last-result">
+          <div class="icon-thumb" id="icon-slot-results"></div>
+          <span>Results.doc</span>
+        </button>
+
+      </nav>
+
+      <!-- Jendela Utama XP Girly -->
+      <section class="xp-window" id="main-window">
+        <header class="xp-titlebar">
+          <div class="xp-title-text">
+            <span id="window-title-icon">💖</span>
+            <span id="window-title-label">Secrets_of_Burnbook.exe</span>
+          </div>
+          <div class="xp-win-controls">
+            <button type="button" class="bubble-win-btn min" id="win-min-btn" title="Minimize" aria-label="Minimize window">–</button>
+            <button type="button" class="bubble-win-btn max" id="win-max-btn" title="Maximize" aria-label="Maximize window">□</button>
+            <button type="button" class="bubble-win-btn cls" id="win-close-btn" title="Back to home" aria-label="Close to home">×</button>
+          </div>
+        </header>
+
+        <div class="xp-window-body">
+          <div id="window-content"></div>
+
+          <footer class="xp-footer-meta">
+            <span>👀 Visitor #<strong>1,000,000</strong> • Burnbook OS 2004</span>
+            <span class="ie6-badge">Best viewed in Internet Explorer 6</span>
+          </footer>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Start Menu Popup -->
+  <div id="start-menu-popup" aria-label="Start menu">
+    <button type="button" class="start-menu-item" data-action="open-plastics">💅 The Plastics</button>
+    <button type="button" class="start-menu-item" data-action="open-home">🏠 Home (Burnbook)</button>
+    <button type="button" class="start-menu-item" data-action="open-quiz1">💬 Quiz 1: Which Plastic</button>
+    <button type="button" class="start-menu-item" data-action="open-quiz2">📱 Quiz 2: Queen Bee</button>
+    <button type="button" class="start-menu-item" data-action="open-quiz3">🗺️ Quiz 3: Lunch Map</button>
+    <button type="button" class="start-menu-item" data-action="open-burnbook">📔 Burn Book Scrapbook</button>
+    <button type="button" class="start-menu-item" data-action="open-inbox">📱 Text Inbox</button>
+    <button type="button" class="start-menu-item" data-action="open-diary">📓 Cady's Diary</button>
+    <button type="button" class="start-menu-item" data-action="open-last-result">📄 Results</button>
+    <button type="button" class="start-menu-item" data-pref="gelap" aria-pressed="false">🌙 Dark mode</button>
+    <button type="button" class="start-menu-item" data-pref="tenang" aria-pressed="false">🤫 Calm mode</button>
+  </div>
+
+  <!-- Taskbar Bawah -->
+  <footer id="xp-taskbar">
+    <div class="taskbar-left">
+      <button type="button" id="start-btn" aria-expanded="false" aria-controls="start-menu-popup">
+        <span>💗</span>
+        <span>Start</span>
+      </button>
+      <button type="button" class="taskbar-pill" data-action="open-plastics">💅 The Plastics</button>
+      <button type="button" class="taskbar-pill" id="wednesday-toggle-btn" aria-pressed="false">🎀 Pink mode: ON</button>
+    </div>
+    <div class="taskbar-right">
+      <button type="button" class="taskbar-pill pref-btn" data-pref="gelap" aria-pressed="false" aria-label="Dark mode" title="Dark mode">🌙</button>
+      <button type="button" class="taskbar-pill pref-btn" data-pref="tenang" aria-pressed="false" aria-label="Calm mode" title="Calm mode">🤫</button>
+      <button type="button" class="taskbar-pill" id="sound-toggle-btn" aria-pressed="false">🔇 Sound: Off</button>
+      <div id="taskbar-clock" aria-label="Current time">12:00</div>
+    </div>
+  </footer>
+
+  <!-- Notifikasi Gosip Pojok Kanan Bawah -->
+  <aside id="gossip-toast" role="status" aria-live="polite">
+    <div class="gossip-head">
+      <strong>
+        💬 Cafeteria Gossip <span class="typing-dots"><span></span><span></span><span></span></span>
+      </strong>
+      <button type="button" class="close-x" id="close-gossip-btn" aria-label="Close gossip notification">×</button>
+    </div>
+    <p id="gossip-toast-text">
+      “Somebody is typing about you…”
+    </p>
+  </aside>
+
+  <!-- Layar Loading Dial-Up -->
+  <div id="dialup-screen" role="dialog" aria-label="Loading Secrets of Burnbook">
+    <div class="dialup-card">
+      <div id="dialup-logo-slot"></div>
+      <h1 class="chrome-title">SECRETS OF BURNBOOK</h1>
+      <p class="dialup-sub">
+        Burn Book OS 2004 • Plastics Edition
+      </p>
+      <div class="dialup-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="dialup-progressbar">
+        <div class="dialup-bar-fill" id="dialup-bar-fill"></div>
+      </div>
+      <p id="dialup-status-text">
+        Dialing the Plastics...
+      </p>
+      <button type="button" class="glossy-btn chrome small" id="skip-dialup-btn">Skip Loading</button>
+    </div>
+  </div>
+
+  <!-- Transisi Buku Harian Bergembok -->
+  <div id="diary-transition" aria-hidden="true">
+    <div class="diary-flap left"></div>
+    <div class="diary-flap right"></div>
+    <div class="diary-lock-badge">🔒 Secrets of Burnbook</div>
+  </div>
+
+  <!-- Layer Konfeti, Kertas Burn Book Terbang, & Glitter -->
+  <div id="fx-layer" aria-hidden="true"></div>
+
+<script src="js/config.js"></script>
+<script src="js/data-stiker.js"></script>
+<script src="js/app-01-gambar.js"></script>
+<script src="js/app-02-data-kuis.js"></script>
+<script src="js/app-03-state.js"></script>
+<script src="js/app-04-audio.js"></script>
+<script src="js/app-05-util.js"></script>
+<script src="js/app-06-layar.js"></script>
+<script src="js/app-07-interaksi.js"></script>
+<script src="js/app-08-fitur.js"></script>
+<script src="js/app-09-burnbook.js"></script>
+<script src="js/app-10-meangirls.js"></script>
+<script src="js/patch-v7.js"></script>
+<script src="js/bahasa-v8.js"></script>
+<script src="js/kuis3-v9.js"></script>
+<script src="js/mobile.js"></script>
+<script src="js/realtime.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/loader.js"></script>
+<link rel="stylesheet" href="style-03-v11.css" id="v11-css">
+<script src="js/burnbook-v11.js"></script>
+<link rel="stylesheet" href="style-04-v12.css" id="v12-css">
+<script src="js/diary-v12.js"></script>
+
+
+<!-- ===== Tampilan ala index (tambahan, hapus blok ini untuk kembali) ===== -->
+<link rel="stylesheet" href="style-05-tampilan.css" id="index-look">
+<script src="js/tampilan.js" id="index-look-js"></script>
+
+<script src="js/myspace.js" id="index-myspace-js"></script>
+<link rel="stylesheet" href="style-06-centil.css" id="v13-centil">
+<script src="js/centil.js" id="v13-centil-js"></script>
+<link rel="stylesheet" href="style-07-font.css" id="v14-font"><link rel="stylesheet" href="style-08-hasil.css" id="v15-hasil">
+<script src="js/hasil.js" id="v15-hasil-js"></script>
+<link rel="stylesheet" href="style-09-judul.css" id="v16-judul"><link rel="stylesheet" href="style-10-dafo.css" id="v17-dafo">
+<link rel="stylesheet" href="style-11-perbaikan.css">
+</body>
+</html>
